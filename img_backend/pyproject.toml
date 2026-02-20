@@ -4,4 +4,16 @@ version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "Django>=5.1",
+    "djangorestframework",
+    "django-cors-headers",
+    "gunicorn",
+    "python-dotenv",
+    "whitenoise",
+    "torch",
+    "torchvision",
+    "numpy",
+    "opencv-python-headless",
+    "Pillow",
+]
